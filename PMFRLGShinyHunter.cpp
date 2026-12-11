@@ -94,60 +94,15 @@ void setting_menu(){
     }
     std:: cin >> answer;
 
-    switch (answer)
-    {
-        case 1:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 2:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 3:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 4:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 5:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 6:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 7:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;
-        case 8:
-            setting_change_message(answer - 1);
-            std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
-            std::cin>>new_button;
-            change_settings(answer - 1,new_button);
-            break;  
-        default:
-            std:: cout<<std:: endl<< "ERROR!" << std:: endl;
-            break;
+    if(answer >=1 and answer <= 9){
+        setting_change_message(answer - 1);
+        std::cout<<"What new "<<buttons[answer - 1]<<" button: ";
+        std::cin>>new_button;
+        change_settings(answer - 1,new_button);
         }
+    else{
+        std:: cout<<std:: endl<< "ERROR!" << std:: endl;
+        } 
 }
 
 int main(){
